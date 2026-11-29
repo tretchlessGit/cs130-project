@@ -9,9 +9,14 @@ I play a lot of video games, so this one caught my attention. It has information
 - Do games with higher review scores usually have better sales?
 - Do games with online multiplayer tend to sell more than games without it?
 
+To determine whether games with online multiplayer tend to have higher sales, I would go through the video_games.csv file and separate the games based on whether Features.Online? is True or False. I would add up the values from Metrics.Sales for each group and divide each total by the number of games in that group. I would then compare the two averages to see which group had higher sales.
+
 ## 2. [Super Bowl Ads](https://corgis-edu.github.io/corgis/csv/super_bowl_ads/)
 
 I also thought this dataset was interesting because it looks at different types of Super Bowl commercials and how many views they got.
 
 - Do funny Super Bowl commercials get more views than commercials that aren't funny?
 - Do ads featuring celebrities get more likes on YouTube than ads without celebrities?
+
+
+
